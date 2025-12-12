@@ -1,0 +1,15 @@
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\obj\Debug\net8.0\Final-project-cs1400.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\obj\Debug\net8.0\Final-project-cs1400.AssemblyInfoInputs.cache
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\obj\Debug\net8.0\Final-project-cs1400.AssemblyInfo.cs
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\obj\Debug\net8.0\Final-project-cs1400.csproj.CoreCompileInputs.cache
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\obj\Debug\net8.0\Final-project-cs1400.sourcelink.json
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\bin\Debug\net8.0\Final-project-cs1400.exe
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\bin\Debug\net8.0\Final-project-cs1400.deps.json
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\bin\Debug\net8.0\Final-project-cs1400.runtimeconfig.json
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\bin\Debug\net8.0\Final-project-cs1400.dll
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\bin\Debug\net8.0\Final-project-cs1400.pdb
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\obj\Debug\net8.0\Final-project-cs1400.dll
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\obj\Debug\net8.0\refint\Final-project-cs1400.dll
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\obj\Debug\net8.0\Final-project-cs1400.pdb
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\obj\Debug\net8.0\Final-project-cs1400.genruntimeconfig.cache
+C:\Users\hamoo\Desktop\code\my-code-dir\Final-project-cs1400\obj\Debug\net8.0\ref\Final-project-cs1400.dll
